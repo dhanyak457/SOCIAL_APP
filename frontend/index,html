@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Social App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Social Media App</h1>
+
+<div>
+  <input id="username" placeholder="Username" />
+  <input id="password" type="password" placeholder="Password" />
+  <button onclick="register()">Register</button>
+  <button onclick="login()">Login</button>
+</div>
+
+<div id="feed"></div>
+
+<script src="app.js"></script>
+</body>
+</html>

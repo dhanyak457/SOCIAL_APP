@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Social App</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Inline SVG favicon to avoid 404 for /favicon.ico -->
+  <link rel="icon" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%23007ACC'/></svg>">
+</head>
+<body>
+
+<h1>Social Media App</h1>
+<p id="status" style="color: #666; font-size: 12px;">Backend: connecting...</p>
+
+<div>
+  <input id="username" placeholder="Username" />
+  <input id="password" type="password" placeholder="Password" />
+  <button onclick="register()">Register</button>
+  <button onclick="login()">Login</button>
+</div>
+
+<div id="feed"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
